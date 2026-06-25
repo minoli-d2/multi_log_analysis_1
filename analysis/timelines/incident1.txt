@@ -1,0 +1,14 @@
+Jun 22 09:10:01 firewall kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=185.234.219.12 DST=10.0.0.5 LEN=60 TTL=51 PROTO=TCP SPT=50000 DPT=22
+Jun 22 09:10:02 firewall kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=185.234.219.12 DST=10.0.0.5 LEN=60 TTL=51 PROTO=TCP SPT=50001 DPT=22
+Jun 22 09:10:03 firewall kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=185.234.219.12 DST=10.0.0.5 LEN=60 TTL=51 PROTO=TCP SPT=50002 DPT=22
+Jun 22 09:10:04 firewall kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=185.234.219.12 DST=10.0.0.5 LEN=60 TTL=51 PROTO=TCP SPT=50003 DPT=22
+Jun 22 09:10:05 server sshd[2001]: Failed password for root from 185.234.219.12 port 50000 ssh2
+Jun 22 09:10:06 server sshd[2002]: Failed password for root from 185.234.219.12 port 50001 ssh2
+Jun 22 09:10:07 server sshd[2003]: Failed password for root from 185.234.219.12 port 50002 ssh2
+Jun 22 09:10:08 server sshd[2004]: Failed password for root from 185.234.219.12 port 50003 ssh2
+Jun 22 09:10:09 server sshd[2005]: Failed password for root from 185.234.219.12 port 50004 ssh2
+Jun 22 09:10:10 server sshd[2006]: Accepted password for root from 185.234.219.12 port 50005 ssh2
+Jun 22 09:10:20 server sudo: root : TTY=pts/1 ; PWD=/root ; COMMAND=/usr/sbin/useradd backupsvc
+Jun 22 09:10:25 server sudo: root : TTY=pts/1 ; PWD=/root ; COMMAND=/usr/bin/passwd backupsvc
+Jun 22 09:10:35 server sudo: root : TTY=pts/1 ; PWD=/root ; COMMAND=/usr/sbin/usermod -aG sudo backupsvc
+Jun 22 09:10:40 server sudo: root : TTY=pts/1 ; PWD=/root ; COMMAND=/usr/sbin/ufw disable

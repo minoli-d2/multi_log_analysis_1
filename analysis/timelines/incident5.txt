@@ -1,0 +1,6 @@
+Jun 22 09:11:03 firewall kernel: [UFW ALLOW] IN=eth0 OUT= MAC= SRC=45.77.88.19 DST=10.0.0.5 LEN=60 TTL=45 PROTO=TCP SPT=52006 DPT=22>
+Jun 22 09:18:01 server sshd[3001]: Failed password for alice from 45.77.88.19 port 55000 ssh2
+Jun 22 09:18:02 server sshd[3002]: Failed password for bob from 45.77.88.19 port 55001 ssh2
+Jun 22 09:18:03 server sshd[3003]: Failed password for charlie from 45.77.88.19 port 55002 ssh2
+Jun 22 09:18:04 server sshd[3004]: Failed password for david from 45.77.88.19 port 55003 ssh2
+Jun 22 09:18:05 server sshd[3005]: Failed password for eve from 45.77.88.19 port 55004 ssh2
